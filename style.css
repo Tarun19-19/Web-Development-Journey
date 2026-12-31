@@ -1,11 +1,30 @@
-h1{
-    color: orange;
+p{
+    color:brown;
+    text-align:center;
+    line-height:30px;
+
 }
-h2{
-    color:white;
-    background-color: black;
+h1{
+    text-align:center;
+    color:red;
+    font-family:Georgia;
+
+}
+h3{
+    text-align:center;
+    color: black;
+}
+a{
+    color:green;
+    text-decoration:none;
 }
 button{
-    color:white;
-    background-color:black;
+    color:violet;
+    background-color:white;
+}
+textarea{
+    color:black;
+}
+span{
+    text-decoration: black underline double;
 }
